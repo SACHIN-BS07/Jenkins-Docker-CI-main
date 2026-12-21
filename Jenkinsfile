@@ -22,13 +22,13 @@ pipeline {
 
         stage('3. Build & Tag Docker Image') {
             steps {
-                bat '"%DOCKER_EXE%" build -t "%REGISTRY%/%IMAGE_NAME%:%BUILD_NUMBER%" .'
+                bat '"C:\\Users\\sachi\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t "%REGISTRY%/%IMAGE_NAME%:%BUILD_NUMBER%" .'
             }
         }
 
         stage('4. Push Image to Registry') {
             steps {
-                bat '"%DOCKER_EXE%" push "%REGISTRY%/%IMAGE_NAME%:%BUILD_NUMBER%"'
+                bat '"C:\\Users\\sachi\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" push "%REGISTRY%/%IMAGE_NAME%:%BUILD_NUMBER%"'
                
             }
         }
